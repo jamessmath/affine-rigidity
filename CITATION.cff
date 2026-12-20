@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite this software release."
+title: "Nested Supports, Shifted Cycles, and Sharp Rigidity of Punctured and Refilled Affine Hyperplane Families (Lean 4 formalization)"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: James
+    family-names: Sealtiel
+    affiliation: "Independent Researcher, New York, USA"
+license: MIT
