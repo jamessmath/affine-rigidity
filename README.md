@@ -4,6 +4,12 @@ Lean 4 formalization accompanying [*Nested Supports, Shifted Cycles, and Sharp R
 
 **James Sealtiel** · Independent Researcher · New York, USA
 
+## What changes in [v1.1.0](https://doi.org/10.5281/zenodo.25466557)
+
+Why can deleting six of the thirteen parallel classes on 26 points introduce a new kind of isomorphism? Page 2 works through the seven surviving classes and shows how a shifted three-cycle acts on them. The revised introduction connects the construction to covering designs, finite geometry and code equivalence. Appendix B maps the results to Lean declarations and explains how to reproduce the checks.
+
+The theorem numbering, proofs and existing PDF path are preserved from [v1.0.0](https://doi.org/10.5281/zenodo.25465165). The PDF filename retains the original manuscript identifier. All 18 Lean files, the toolchain and the dependency lockfile are unchanged. The archived verification report and output are from v1.0.0.
+
 ## Verify from a fresh checkout
 
 Install [Elan](https://github.com/leanprover/elan#installation), then run these commands at the repository root. The toolchain file selects Lean 4.19.0. The Lake manifest pins Mathlib v4.19.0 at commit `c44e0c8ee63ca166450922a373c7409c5d26b00b` and records the transitive dependency revisions.
@@ -25,7 +31,9 @@ The main classification covers finite fields of size $q$ and vector spaces of di
 
 | Manuscript result | Main Lean declarations |
 | --- | --- |
+| Lemmas 3.1–3.3, recovery, detection and pair obstruction | `Presentation.card_inter_eq_one_iff`, [`detection`, `pair_obstruction_eq`, `pair_obstruction_nesting`](AffineRigidity/Detection.lean) |
 | Theorem 3.4, flip hierarchy and sharpness | [`universal_flip_hierarchy`, `universal_flip_hierarchy_sharpness`](AffineRigidity/FlipHierarchyComplete.lean) |
+| Proposition 3.5, uniqueness under the numerical hypothesis | [`uniqueness_semilinear_shiftedCycle`](AffineRigidity/Uniqueness.lean) |
 | Lemma 4.1, minimal field and basis independence for a fixed component span | [`adaptedSystem_compField_eq_minimalField`, `adaptedSystem_compField_indep_of_basis`](AffineRigidity/ReviewResolutions.lean) |
 | Theorem 4.2, unflipped structure | [`complete_unflipped_structure_forward`, `complete_unflipped_structure_converse`](AffineRigidity/UnflippedClassification.lean) |
 | Theorem 4.4, fixed-target compatibility and lift counts | [`preserves_blocks_iff_refill_eq`, `preserves_blocks_composite_cycle_iff`, `card_blockIsoLift`, `card_compositeBlockIsoLift`](AffineRigidity/ReviewResolutions.lean) |
